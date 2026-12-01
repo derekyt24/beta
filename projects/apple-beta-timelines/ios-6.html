@@ -1,0 +1,52 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://rsms.me/">
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iOS 6 &#8211; Apple beta timelines</title>
+    <link rel="icon" type="image/png" href="/assets/20260831-betafavicon.png">
+    <link rel="stylesheet" href="../../assets/style-sheets/apple-beta-timelines.css">
+    <style>
+        @media (max-width:600px) {
+            body.page-framed-wallpaper #page-scroll {
+                background-image:url('https://beta.derekyt.dev/assets/bg-images/apple-beta-timelines-ios-6-wallpaper-mobile.png');
+            }
+        }
+
+        @media (min-width:601px) {
+            body {
+                background-image:url('https://beta.derekyt.dev/assets/bg-images/apple-beta-timelines-ios-6-wallpaper-desktop.png');
+            }
+        }
+    </style>
+</head>
+<body class="page-framed page-framed-wallpaper">
+    <div id="page-scroll">
+    {% include site-header.html %}
+
+    <main>
+        <h1>iOS 6</h1>
+        <label class="version-picker" for="software-version">
+            <span>
+                <select id="software-version" aria-label="Choose an iOS 6 version">
+                    <option value="6-0">iOS 6.0</option>
+                    <option value="6-1">iOS 6.1</option>
+                </select>
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                    <path d="M3 5.5 8 10.5l5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </span>
+        </label>
+
+        <section id="release-grid" class="release-grid" aria-live="polite"></section>
+    </main>
+    <footer id="timeline-footnote" class="timeline-footnote" hidden></footer>
+    <script src="/assets/scripts/apple-beta-timelines.js" defer></script>
+    </div>
+
+    </body>
+</html>

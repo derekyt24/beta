@@ -254,7 +254,7 @@
                                         { name: "iOS 10.0.2", date: "September 23, 2016" },
                                         { name: "iOS 10.0.3&#185;", date: "October 17, 2016" }
                                     ],
-                                    className: "release-pair-builds"
+                                    className: "release-pair-tight"
                                 }
                             ]
                         },
@@ -428,7 +428,7 @@
                             ],
                             supplemental: [
                                 { name: "iOS 11.2.6", date: "February 19, 2018" }
-                                ]
+                            ]
                         },
                         "11-3": {
                             label: "iOS 11.3",
@@ -444,7 +444,7 @@
                             ],
                             supplemental: [
                                 { name: "iOS 11.3.1", date: "April 24, 2018" }
-                                ]
+                            ],
                         },
                         "11-4": {
                             label: "iOS 11.4",
@@ -529,8 +529,6 @@
                             label: "iOS 12.1.2 + 12.1.3",
                             intro: "iOS 12.1.3 beta 2 is a continuation of iOS 12.1.2.",
                             releases: [
-                                { name: "iOS 12.1.2 beta 1", date: "December 10, 2018", alignment: "left" },
-                                { name: "iOS 12.1.2 final build", date: "December 17, 2018", alignment: "right" },
                                 { name: "iOS 12.1.3 beta 2", date: "December 19, 2018", alignment: "left" },
                                 { name: "iOS 12.1.3 beta 3", date: "January 7, 2019", alignment: "right" },
                                 { name: "iOS 12.1.3 beta 4", date: "January 10, 2019", spanTwo: true },
@@ -591,21 +589,24 @@
                                         { name: "iOS 12.4.1", date: "August 26, 2019" },
                                         { name: "iOS 12.4.2", date: "September 26, 2019" },
                                         { name: "iOS 12.4.3", date: "October 28, 2019" }
-                                    ]
+                                    ],
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
                                         { name: "iOS 12.4.4", date: "December 10, 2019" },
                                         { name: "iOS 12.4.5", date: "January 28, 2020" },
                                         { name: "iOS 12.4.6", date: "March 24, 2020" }
-                                    ]
+                                    ],
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
                                         { name: "iOS 12.4.7", date: "May 20, 2020" },
                                         { name: "iOS 12.4.8", date: "July 15, 2020" },
                                         { name: "iOS 12.4.9", date: "November 5, 2020"}
-                                    ]
+                                    ],
+                                    className: "release-trio-tight"
                                 }
                             ]
                         },
@@ -617,21 +618,24 @@
                                         { date: "iOS 12.5", note: "Final build: Dec 14, 2020" },
                                         { date: "iOS 12.5.1", note: "Final build: Jan 11, 2021" },
                                         { date: "iOS 12.5.2", note: "Final build: Mar 26, 2021" }
-                                    ]
+                                    ],
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
                                         { date: "iOS 12.5.3", note: "Final build: May 3, 2021" },
                                         { date: "iOS 12.5.4", note: "Final build: Jun 14, 2021" },
                                         { date: "iOS 12.5.5", note: "Final build: Sep 23, 2021" }
-                                    ]
+                                    ],
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
                                         { date: "iOS 12.5.6", note: "Final build: Aug 31, 2022" },
                                         { date: "iOS 12.5.7", note: "Final build: Jan 23, 2023" },
                                         { date: "iOS 12.5.8", note: "Final build: Jan 26, 2026"}
-                                    ]
+                                    ],
+                                    className: "release-trio-tight"
                                 }
                             ]
                         }
@@ -675,7 +679,8 @@
                                         { name: "iOS 13.1.1", date: "September 27, 2019" },
                                         { name: "iOS 13.1.2", date: "September 30, 2019" },
                                         { name: "iOS 13.1.3", date: "October 15, 2019" }
-                                    ]
+                                    ],
+                                    className: "release-trio-tight"
                                 }
                             ]
                         },
@@ -815,7 +820,7 @@
                                         { name: "iOS 14.1 GM build", date: "October 13, 2020" },
                                         { name: "iOS 14.1 final build", date: "October 20, 2020" }
                                     ],
-                                    className: "release-pair-tight"
+                                    className: "release-pair-builds"
                                 }
                             ],
                         },
@@ -940,7 +945,7 @@
                                         { name: "iOS 14.8", date: "September 13, 2021" },
                                         { name: "iOS 14.8.1", date: "October 26, 2021" }
                                     ],
-                                    className: "release-pair-builds"
+                                    className: "release-pair-tight"
                                 },
                             ]
                         },
@@ -1098,7 +1103,7 @@
                                         { date: "iOS 15.7.1", note: "RC build: Oct 18, 2022\nFinal build: Oct 27, 2022" },
                                         { date: "iOS 15.7.2", note: "RC build: Dec 7, 2022\nFinal build: Dec 13, 2022"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -1106,15 +1111,16 @@
                                         { date: "iOS 15.7.4", note: "RC build: Mar 21, 2023\nFinal build: Mar 27, 2023" },
                                         { date: "iOS 15.7.5", note: "Final build: Apr 10, 2023"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
-                                    trio: [
+                                    quad: [
                                         { date: "iOS 15.7.6", note: "RC build: May 9, 2023\nFinal build: May 18, 2023" },
                                         { date: "iOS 15.7.7", note: "Final build: Jun 21, 2023" },
-                                        { date: "iOS 15.7.8", note: "RC build: Jul 18, 2023\nFinal build: July 24, 2023"}
+                                        { date: "iOS 15.7.8", note: "RC build: Jul 18, 2023\nFinal build: July 24, 2023"},
+                                        { date: "iOS 15.7.9", note: "Final build: Sep 11, 2023" },
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-quad-tight"
                                 },
                             ]
                         },
@@ -1127,7 +1133,7 @@
                                         { date: "iOS 15.8.1", note: "RC build: Jan 17, 2024\nFinal build: Jan 22, 2024" },
                                         { date: "iOS 15.8.2", note: "RC build: Feb 27, 2024\nFinal build: Mar 5, 2024"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -1135,7 +1141,7 @@
                                         { date: "iOS 15.8.4", note: "Final build: Mar 31, 2025" },
                                         { date: "iOS 15.8.5", note: "RC build: Sep 9, 2025\nFinal build: Sep 15, 2025"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -1143,7 +1149,7 @@
                                         { date: "iOS 15.8.7", note: "Final build: Mar 11, 2026" },
                                         { date: "iOS 15.8.8", note: "Final build: May 11, 2026"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                             ]
                         },
@@ -1307,7 +1313,7 @@
                                         { date: "iOS 16.7.1", note: "Final build: Oct 10, 2023" },
                                         { date: "iOS 16.7.2", note: "RC build: Oct 17, 2023\nFinal build: Oct 25, 2023"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -1315,7 +1321,7 @@
                                         { date: "iOS 16.7.4", note: "Final build: Dec 19, 2023" },
                                         { date: "iOS 16.7.5", note: "RC build: Jan 17, 2024\nFinal build: Jan 22, 2024"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -1323,7 +1329,7 @@
                                         { date: "iOS 16.7.7", note: "Final build: Mar 21, 2024" },
                                         { date: "iOS 16.7.8", note: "RC build: May 7, 2024\nFinal build: May 13, 2024"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -1331,7 +1337,7 @@
                                         { date: "iOS 16.7.10", note: "Final build: Aug 7, 2024" },
                                         { date: "iOS 16.7.11", note: "Final build: Mar 31, 2025"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -1339,14 +1345,14 @@
                                         { date: "iOS 16.7.13", note: "Final build: Jan 26, 2026" },
                                         { date: "iOS 16.7.14", note: "Final build: Feb 2, 2026"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     pair: [
                                         { date: "iOS 16.7.15", note: "Final build: Mar 11, 2026" },
                                         { date: "iOS 16.7.16", note: "Final build: May 11, 2026" }
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                             ]
                         }
@@ -1512,7 +1518,7 @@
                                         { date: "iOS 17.7.1", note: "RC build: Oct 21, 2024\nFinal build: Oct 28, 2024" },
                                         { date: "iOS 17.7.2", note: "Final build: Nov 19, 2024" },
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                             ]
                         }
@@ -1936,11 +1942,68 @@
                             releases: [
                                 { name: "iOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "iOS 27.3 beta 2", date: "Nov 16, 2026", note: "build 2: Nov 19, 2026" },
+                                { name: "iOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
                             ]
                         }
                     };
             initializeTimelinePage(timelines);
-        },  
+        },
+        "ios-6.html": () => {
+            const timelines = {
+                        "6-0": {
+                            label: "iOS 6.0",
+                            releases: [
+                                { name: "iOS 6.0 beta 1", date: "June 11, 2012", alignment: "left" },
+                                { name: "iOS 6.0 beta 2", date: "June 25, 2012", alignment: "right" },
+                                { name: "iOS 6.0 beta 3", date: "July 16, 2012", alignment: "left" },
+                                { name: "iOS 6.0 beta 4", date: "August 6, 2012", alignment: "right" },
+                                {
+                                    pair: [
+                                        { name: "iOS 6.0 final build", date: "August 27, 2012", note: "build 2: September 19, 2012" },
+                                        { name: "iOS 6.0 GM build", date: "September 12, 2012" }
+                                    ],
+                                    className: "release-pair-builds"
+                                }
+                            ],
+                            supplemental: [
+                                {
+                                    pair: [
+                                        { name: "iOS 6.0.1", date: "October 29, 2012" },
+                                        { name: "iOS 6.0.2", date: "December 13, 2012" },
+                                    ],
+                                    className: "release-pair-tight"
+                                },
+                            ]
+                        },
+                        "6-1": {
+                            label: "iOS 6.1",
+                            releases: [
+                                { name: "iOS 6.1 beta 1", date: "November 1, 2012", alignment: "left" },
+                                { name: "iOS 6.1 beta 2", date: "November 12, 2012", alignment: "right" },
+                                { name: "iOS 6.1 beta 3", date: "December 3, 2012", alignment: "left" },
+                                { name: "iOS 6.1 beta 4", date: "December 17, 2012", alignment: "right" },
+                                {
+                                    pair: [
+                                        { name: "iOS 6.1 final build", date: "January 7, 2013", note: "re-release: January 28, 2013" },
+                                        { name: "iOS 6.1 GM build", date: "January 26, 2013" }
+                                    ],
+                                    className: "release-pair-builds"
+                                }
+                            ],
+                            supplemental: [
+                                {
+                                    trio: [
+                                        { date: "iOS 6.1.1", note: "beta 1: Feb 6, 2013\nfinal build: Feb 11, 2013" },
+                                        { date: "iOS 6.1.2", note: "final build: Feb 19, 2013" },
+                                        { date: "iOS 6.1.3", note: "beta 2: Feb 21, 2013\nfinal build: Mar 13, 2013" },
+                                    ],
+                                    className: "release-trio-tight"
+                                },
+                            ]
+                        },
+                    };
+            initializeTimelinePage(timelines);
+        },        
         "ios-7.html": () => {
             const timelines = {
                         "7-0": {
@@ -1998,7 +2061,7 @@
                             ],
                             supplemental: [
                                 {
-                                    trio: [
+                                    pair: [
                                         { name: "iOS 7.1.1", date: "April 22, 2014" },
                                         { name: "iOS 7.1.2", date: "June 30, 2014" }
                                     ],
@@ -2050,7 +2113,8 @@
                                         { date: "iOS 8.1.1", note: "beta 1: Nov 3, 2014\nfinal build: Nov 17, 2014" },
                                         { date: "iOS 8.1.2", note: "final build: Dec 9, 2014" },
                                         { date: "iOS 8.1.3", note: "final build: Jan 27, 2015" }
-                                    ]
+                                    ],
+                                    className: "release-trio-tight"
                                 }
                             ]
                         },
@@ -2230,7 +2294,8 @@
                                         { name: "iPadOS 13.1.1", date: "September 27, 2019" },
                                         { name: "iPadOS 13.1.2", date: "September 30, 2019" },
                                         { name: "iPadOS 13.1.3", date: "October 15, 2019" }
-                                    ]
+                                    ],
+                                    className: "release-trio-tight"
                                 }
                             ]
                         },
@@ -2370,7 +2435,7 @@
                                         { name: "iPadOS 14.1 GM build", date: "October 13, 2020" },
                                         { name: "iPadOS 14.1 final build", date: "October 20, 2020" }
                                     ],
-                                    className: "release-pair-tight"
+                                    className: "release-pair-builds"
                                 }
                             ],
                         },
@@ -2492,7 +2557,7 @@
                                         { name: "iPadOS 14.8", date: "September 13, 2021" },
                                         { name: "iPadOS 14.8.1", date: "October 26, 2021" }
                                     ],
-                                    className: "release-pair-builds"
+                                    className: "release-pair-tight"
                                 },
                             ]
                         },
@@ -2650,7 +2715,7 @@
                                         { date: "iPadOS 15.7.1", note: "RC build: Oct 18, 2022\nFinal build: Oct 27, 2022" },
                                         { date: "iPadOS 15.7.2", note: "RC build: Dec 7, 2022\nFinal build: Dec 13, 2022"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -2658,15 +2723,16 @@
                                         { date: "iPadOS 15.7.4", note: "RC build: Mar 21, 2023\nFinal build: Mar 27, 2023" },
                                         { date: "iPadOS 15.7.5", note: "Final build: Apr 10, 2023"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
-                                    trio: [
+                                    quad: [
                                         { date: "iPadOS 15.7.6", note: "RC build: May 9, 2023\nFinal build: May 18, 2023" },
                                         { date: "iPadOS 15.7.7", note: "Final build: Jun 21, 2023" },
-                                        { date: "iPadOS 15.7.8", note: "RC build: Jul 18, 2023\nFinal build: Jul 24, 2023"}
+                                        { date: "iPadOS 15.7.8", note: "RC build: Jul 18, 2023\nFinal build: Jul 24, 2023"},
+                                        { date: "iPadOS 15.7.9", note: "Final build: Sep 11, 2023" },
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-quad-tight"
                                 },
                             ]
                         },
@@ -2679,7 +2745,7 @@
                                         { date: "iPadOS 15.8.1", note: "RC build: Jan 17, 2024\nFinal build: Jan 22, 2024" },
                                         { date: "iPadOS 15.8.2", note: "RC build: Feb 27, 2024\nFinal build: Mar 5, 2024"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -2687,7 +2753,7 @@
                                         { date: "iPadOS 15.8.4", note: "Final build: Mar 31, 2025" },
                                         { date: "iPadOS 15.8.5", note: "RC build: Sep 9, 2025\nFinal build: Sep 15, 2025"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -2695,7 +2761,7 @@
                                         { date: "iPadOS 15.8.7", note: "Final build: Mar 11, 2026" },
                                         { date: "iPadOS 15.8.8", note: "Final build: May 11, 2026"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                             ]
                         },
@@ -2838,7 +2904,7 @@
                                         { date: "iPadOS 16.7.1", note: "Final build: Oct 10, 2023" },
                                         { date: "iPadOS 16.7.2", note: "RC build: Oct 17, 2023\nFinal build: Oct 25, 2023"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -2846,7 +2912,7 @@
                                         { date: "iPadOS 16.7.4", note: "Final build: Dec 19, 2023" },
                                         { date: "iPadOS 16.7.5", note: "RC build: Jan 17, 2024\nFinal build: Jan 22, 2024"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -2854,7 +2920,7 @@
                                         { date: "iPadOS 16.7.7", note: "Final build: Mar 21, 2024" },
                                         { date: "iPadOS 16.7.8", note: "RC build: May 7, 2024\nFinal build: May 13, 2024"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -2862,7 +2928,7 @@
                                         { date: "iPadOS 16.7.10", note: "Final build: Aug 7, 2024" },
                                         { date: "iPadOS 16.7.11", note: "Final build: Mar 31, 2025"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     trio: [
@@ -2870,14 +2936,14 @@
                                         { date: "iPadOS 16.7.13", note: "Final build: Jan 26, 2026" },
                                         { date: "iPadOS 16.7.14", note: "Final build: Feb 2, 2026"}
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                                 {
                                     pair: [
                                         { date: "iPadOS 16.7.15", note: "Final build: Mar 11, 2026" },
                                         { date: "iPadOS 16.7.16", note: "Final build: May 11, 2026" }
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-trio-tight"
                                 },
                             ]
                         }
@@ -2902,7 +2968,7 @@
                                         { name: "iPadOS 17.0 RC build", date: "September 12, 2023" },
                                         { name: "iPadOS 17.0 final build", date: "September 18, 2023" }
                                     ],
-                                    className: "release-trio-tight"
+                                    className: "release-pair-builds"
                                 }
                             ],
                             supplemental: [
@@ -2911,7 +2977,8 @@
                                         { name: "iPadOS 17.0.1", date: "September 21, 2023" },
                                         { name: "iPadOS 17.0.2", date: "September 26, 2023" },
                                         { name: "iPadOS 17.0.3", date: "October 4, 2023" }
-                                    ]
+                                    ],
+                                    className: "release-trio-tight"
                                 }
                             ]
                         },
@@ -3482,6 +3549,7 @@
                             releases: [
                                 { name: "iPadOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "iPadOS 27.3 beta 2", date: "Nov 16, 2026", note: "build 2: Nov 19, 2026" },
+                                { name: "iPadOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
                             ]
                         }
                     };
@@ -5718,35 +5786,35 @@
                                         { date: "macOS 15.7", note: "RC build 1: Aug 5, 2025\nRC build 2: Aug 11, 2025\nRC build 3: Aug 18, 2025\nRC build 4: Aug 25, 2025\nRC build 5: Sep 2, 2025\nRC build 6: Sep 9, 2025\nFinal build: Sep 15, 2025" },
                                         { date: "macOS 15.7.1", note: "RC build: Sep 22, 2025\nFinal build: Sep 29, 2025" },
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-pair-tight"
                                 },
                                 {
                                     pair: [
                                         { date: "macOS 15.7.2", note: "RC build 1: Oct 6, 2025\nRC build 2: Oct 13, 2025\nRC build 3: Oct 20, 2025\nRC build 4: Oct 28, 2025\nFinal build: Nov 3, 2025" },
                                         { date: "macOS 15.7.3", note: "RC build 1: Nov 6, 2025\nRC build 2: Nov 12, 2025\nRC build 3: Nov 17, 2025\nRC build 4: Dec 3, 2025\nFinal build: Dec 12, 2025" },
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-pair-tight"
                                 },
                                 {
                                     pair: [
                                         { date: "macOS 15.7.4", note: "RC build 1: Dec 15, 2025\nRC build 2: Jan 12, 2026\nRC build 3: Jan 26, 2026\nRC build 4: Feb 4, 2026\nFinal build: Feb 11, 2026" },
                                         { date: "macOS 15.7.5", note: "RC build 1: Feb 16, 2026\nRC build 2: Feb 23, 2026\nRC build 3: Mar 2, 2026\nRC build 4: Mar 9, 2026\nRC build 5: Mar 18, 2026\nFinal build: Mar 24, 2026" },
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-pair-tight"
                                 },
                                 {
                                     pair: [
                                         { date: "macOS 15.7.6", note: "RC build 1: Mar 30, 2026\nRC build 2: Apr 13, 2026" },
                                         { date: "macOS 15.7.7", note: "RC build 1&#185;: Apr 20, 2026\nRC build 2: Apr 27, 2026\nRC build 3: May 4, 2026\nFinal build: May 11, 2026" },
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-pair-tight"
                                 },
                                 {
                                     pair: [
                                         { date: "macOS 15.7.8", note: "RC build 1: May 26, 2026\nRC build 2: Jun 15, 2026\nRC build 3: Jun 29, 2026\nRC build 4: Jul 6, 2026\nRC build 5: Jul 13, 2026\nRC build 6: Jul 20, 2026\nRC build 7: Jul 24, 2026\nFinal build: Jul 27, 2026" },
                                         { date: "macOS 15.7.9", note: "Final build: Aug 6, 2026" },
                                     ],
-                                    className: "release-pair-compact"
+                                    className: "release-pair-tight"
                                 },
                             ]
                         },
@@ -5765,7 +5833,7 @@
                                 {
                                     pair: [
                                         { date: "macOS 15.8.3", note: "RC build 1: Nov 3, 2026\nFinal build: Nov 9, 2026" },
-                                        { date: "macOS 15.8.4", note: "RC build 1: Nov 16, 2026" },
+                                        { date: "macOS 15.8.4", note: "RC build 1: Nov 16, 2026\nRC build 2: Nov 30, 2026" },
                                     ],
                                     className: "release-pair-tight"
                                 }
@@ -5940,7 +6008,7 @@
                                 {
                                     pair: [
                                         { date: "macOS 26.7.3", note: "RC build 1: Nov 3, 2026\nFinal build: Nov 9, 2026" },
-                                        { date: "macOS 26.7.4", note: "RC build 1: Nov 16, 2026" },
+                                        { date: "macOS 26.7.4", note: "RC build 1: Nov 16, 2026\nRC build 2: Nov 30, 2026" },
                                     ],
                                     className: "release-pair-tight"
                                 }
@@ -5998,6 +6066,7 @@
                             releases: [
                                 { name: "macOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "macOS 27.3 beta 2", date: "Nov 16, 2026" },
+                                { name: "macOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
                             ]
                         }
                     };
@@ -7998,6 +8067,7 @@
                             releases: [
                                 { name: "tvOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "tvOS 27.3 beta 2", date: "Nov 16, 2026" },
+                                { name: "tvOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
                             ]
                         }
                     };
@@ -8449,6 +8519,7 @@
                             releases: [
                                 { name: "visionOS 27.3 beta 1", date: "November 3, 2026", alignment: "left" },
                                 { name: "visionOS 27.3 beta 2", date: "November 16, 2026", alignment: "right" },
+                                { name: "visionOS 27.3 beta 3", date: "November 30, 2026", spanTwo: true },
                             ]
                         }
                     };
@@ -8978,7 +9049,8 @@
                             label: "watchOS 27.3",
                             releases: [
                                 { name: "watchOS 27.3 beta 1", date: "Nov 3, 2026" },
-                                { name: "watchOS 27.3 beta 2", date: "Nov 16, 2026" }
+                                { name: "watchOS 27.3 beta 2", date: "Nov 16, 2026" },
+                                { name: "watchOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
                             ]
                         }
                     };

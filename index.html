@@ -162,7 +162,14 @@
         @media (prefers-color-scheme: light) {
             .photo-dark { display: none; }
             .graphic-dark { display: none; }
-        }        
+        }
+        
+        @media (max-width: 600px) {
+            .photo-light, .photo-dark {
+                width: 150px;
+                height: 150px;
+            }
+        }
 
         #beta-modal-overlay {
             display: none;
@@ -382,6 +389,12 @@
             letter-spacing:-0.02em;
         }
 
+        @media (max-width: 600px) {
+            .welcome-font {
+                margin: 20px 0 12.5px;
+            }
+        }
+
         .body-text-main {
             line-height:25px;
             margin: 15px 0px 7.5px 0px;
@@ -410,11 +423,109 @@
             width:100%;
         }
 
+        .project-selector {
+            margin-top:5px;
+            margin-bottom:7.5px;
+            font-size:18px;
+            font-weight:500;
+        }
+        
+        .project-card {
+            width:100%;
+            max-width:500px;
+            container-type:inline-size;
+            padding:15px;
+            margin-bottom:15px;
+            border-radius:12px;
+            background-position:center;
+            background-size:cover;
+            background-repeat:no-repeat;
+            box-shadow:0 16px 32px rgba(0,0,0,0.25);
+            color:#ffffff;
+        }
+
+        .project-card.project-apple {
+            background-image:url('https://beta.derekyt.dev/assets/apple-beta-timelines-button-dark.png');
+        }
+        
+        @media (prefers-color-scheme: light) {
+            .project-card.project-apple {
+                background-image:url('https://beta.derekyt.dev/assets/apple-beta-timelines-button-light.png');
+            }
+        }
+        
+        .project-picker {
+            position:relative;
+        }
+
+        .project-selector select option {
+            background-color:#ffffff;
+            color:#000000;
+        }
+
+        .project-details {
+            margin-top:0;
+        }
+
+        .project-details p {
+            margin-top:0;
+        }
+
+        .project-description {
+            margin-bottom: 7.5px;
+            font-size:16px;
+            font-weight:400;
+            line-height:24px;
+        }
+
+        .project-description-compatibility {
+            margin-bottom: 7.5px;
+            width: 350px;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 24px;
+        }
+
+        .project-links {
+            font-size:16px;
+            font-weight:400;
+            margin-bottom: 10px;
+        }
+
+        .project-links-legacy {
+            font-size: 12px;
+            font-weight: 300;
+            margin: 0 0 5px 0;
+            color: rgba(255,255,255,0.3);
+        }
+
+        .project-card a:link,
+        .project-card a:visited {
+            color:inherit;
+            opacity:1;
+        }
+
+        .project-card a:hover {
+            opacity:0.75;
+        }
+
+        .project-details p:last-child {
+            margin-bottom:0;
+        }
+
+        @media (max-width:600px) {
+            .project-card {
+                padding:15px;
+                border-radius:10px;
+                width: calc(100% - 30px)
+            }
+        }        
+
         h2.featured {
             font-weight:500;
             letter-spacing:-0.02em;
             font-size:28px;
-            margin:15px 0px 17.5px 0px;
+            margin:17.5px 0px 12.5px 0px;
         }
 
         .graphic-light,
@@ -423,7 +534,7 @@
             height:100px;
             border-radius: 5px;
             object-fit:cover;
-        }
+        }        
 
         .project-frame {
             display: flex;
@@ -516,10 +627,24 @@
         <p class="body-text-main">Hi! I'm Derek. Student, learning dev, and enthusiast for tech, (modern) cars, and weather.</p>
         <p class="body-text">I make the Apple beta timelines, Android beta timelines, and compatibility charts projects. You can find links to those on the <a href="/projects">Projects</a> page.</p>
         <h2 class="featured">Featured project</h2>
-        <div class="project-frame">
-            <img class="graphic-light" src="https://derekyt.dev/assets/graphics/apple-beta-timelines/light.png">
-            <img class="graphic-dark" src="https://derekyt.dev/assets/graphics/apple-beta-timelines/dark.png">
-            <div>
+        <section class="project-selector" aria-label="Project details">
+        <div class="project-card project-apple">
+            <div class="project-picker">
+            <div id="project-details" class="project-details">
+                <section data-project="apple">
+                    <p class="project-selector">Apple beta timelines</p>
+                    <p class="project-description">An extensive library of release dates for builds of Apple platforms.</p>
+                    <p class="project-links"><a class="custom-underline" href="https://beta.derekyt.dev/projects/apple-beta-timelines">Try version 2.1 (beta)</a> <span style="font-weight:700;">&middot;</span> <a href="/releases/apple-beta-timelines/">Release notes</a></p>
+                    <p class="project-links-legacy">Legacy version: <a href="https://drive.google.com/drive/folders/1Vw2k4fz856dKxGk3J6SnUQwa-9xgCM7D?usp=sharing" target="_blank" rel="noopener">click here</a></p>
+                </section>
+            </div>
+        </div>
+        </section>        
+
+        <div hidden class="project-frame">
+            <img class="graphic-light" src="https://derekyt.dev/assets/graphics/apple-beta-timelines/light.png" hidden>
+            <img class="graphic-dark" src="https://derekyt.dev/assets/graphics/apple-beta-timelines/dark.png" hidden>
+            <div hidden>
                 <p class="featured-project-head">Apple beta timelines</p>
                 <p class="featured-project-description">An extensive library of release dates for builds of Apple platforms.</p>
                 <p class="featured-project-description"><a href="https://beta.derekyt.dev/projects/apple-beta-timelines">Try version 2.1 (beta)</a> <span style="font-weight:700;">&middot;</span> <a href="https://derekyt.dev/releases/apple-beta-timelines">Release notes</a></p>

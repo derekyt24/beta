@@ -422,7 +422,7 @@ h1 {
     color: rgba(255, 255, 255, 0.75);
     font-size: 21px;
     font-weight: 450;
-    letter-spacing: -0.005em;
+    letter-spacing: 0em;
     line-height:1.4;
     white-space: pre-line;
 }
