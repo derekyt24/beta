@@ -1,0 +1,57 @@
+---
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://rsms.me/">
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OS X 10.8 &#8211; Apple beta timelines</title>
+    <link rel="icon" type="image/png" href="/assets/20260831-betafavicon.png">
+    <link rel="stylesheet" href="../../assets/style-sheets/apple-beta-timelines.css">
+    <style>
+        @media (max-width:600px) {
+            body.page-framed-wallpaper #page-scroll {
+                background-image:url('https://beta.derekyt.dev/assets/bg-images/apple-beta-timelines-os-x-10-8-wallpaper-mobile.png');
+            }
+        }
+
+        @media (min-width:601px) {
+            body {
+                background-image:url('https://beta.derekyt.dev/assets/bg-images/apple-beta-timelines-os-x-10-8-wallpaper-desktop.png');
+            }
+        }
+    </style>
+</head>
+<body class="page-framed page-framed-wallpaper">
+    <div id="page-scroll">
+    {% include site-header.html %}
+
+    <main>
+        <h1>OS X 10.8</h1>
+        <p id="timeline-picker-note" class="timeline-picker-note">OS X 10.8 also known as OS X Mountain Lion</p>
+        <label class="version-picker" for="software-version">
+            <span>
+                <select id="software-version" aria-label="Choose an OS X 10.8 version">
+                    <option value="10-8">OS X 10.8</option>
+                    <option value="10-8-1">OS X 10.8.1</option>
+                    <option value="10-8-2">OS X 10.8.2</option>
+                    <option value="10-8-3">OS X 10.8.3</option>
+                    <option value="10-8-4">OS X 10.8.4</option>
+                    <option value="10-8-5">OS X 10.8.5</option>
+                </select>
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                    <path d="M3 5.5 8 10.5l5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+            </span>
+        </label>
+
+        <section id="release-grid" class="release-grid" aria-live="polite"></section>
+    </main>
+    <footer id="timeline-footnote" class="timeline-footnote" hidden></footer>
+    <script src="/assets/scripts/apple-beta-timelines.js" defer></script>
+    </div>
+
+    </body>
+</html>

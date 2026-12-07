@@ -12,13 +12,11 @@
         });
 
         window.setTimeout(() => {
-            // The replay uses the page's existing renderer with the latest selection.
             state.queued = false;
             state.replaying = true;
             select.dispatchEvent(new Event("change", { bubbles: true }));
 
             state.elements.forEach(({ element, visibleOpacity }) => {
-                // Commit the newly rendered content at opacity 0 before fading it back in.
                 void element.offsetWidth;
                 element.style.opacity = visibleOpacity;
             });
@@ -152,10 +150,10 @@
     const pageInitializers = {
         "index.html": () => {
             const timelineData = {
-                    ios: { label: "iOS", versions: ["7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "26", "27"] },
+                    ios: { label: "iOS", versions: ["6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "26", "27"] },
                     ipados: { label: "iPadOS", versions: ["13", "14", "15", "16", "17", "18", "26", "27"] },
-                    "os-x": { label: "OS X", versions: ["10.9", "10.10", "10.11"]},
-                    macos: { label: "macOS", versions: ["10.12", "10.13", "10.14", "10.15", "11", "12", "13", "14", "15", "26", "27"]},
+                    "os-x": { label: "OS X", versions: ["10.9", "10.10", "10.11"] },
+                    macos: { label: "macOS", versions: ["10.12", "10.13", "10.14", "10.15", "11", "12", "13", "14", "15", "26", "27"] },
                     visionos: { label: "visionOS", versions: ["1", "2", "26", "27"] },
                     watchos: { label: "watchOS", versions: ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "26", "27" ] },
                     tvos: { label: "tvOS", versions: ["9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "26", "27" ] },
@@ -229,7 +227,7 @@
         "ios-10.html": () => {
             const timelines = {
                         "10-0": {
-                            label: "iOS 10-0",
+                            label: "iOS 10.0",
                             footnote: "1: Released only for iPhone 7 and 7 Plus.",
                             releases: [
                                 { name: "iOS 10.0 beta 1", date: "June 13, 2016", alignment: "left" },
@@ -393,7 +391,6 @@
                         },
                         "11-2": {
                             label: "iOS 11.2",
-                            columnGap: "175px",
                             releases: [
                                 { name: "iOS 11.2 beta 1", date: "October 30, 2017", alignment: "left" },
                                 { name: "iOS 11.2 beta 2", date: "November 6, 2017", alignment: "right" },
@@ -415,7 +412,6 @@
                         },
                         "11-2-5": {
                             label: "iOS 11.2.5",
-                            columnGap: "175px",
                             releases: [
                                 { name: "iOS 11.2.5 beta 1", date: "December 13, 2017", alignment: "left" },
                                 { name: "iOS 11.2.5 beta 2", date: "December 19, 2017", alignment: "right" },
@@ -432,7 +428,6 @@
                         },
                         "11-3": {
                             label: "iOS 11.3",
-                            columnGap: "220px",
                             releases: [
                                 { name: "iOS 11.3 beta 1", date: "January 24, 2018", alignment: "left" },
                                 { name: "iOS 11.3 beta 2", date: "February 6, 2018", alignment: "right" },
@@ -448,7 +443,6 @@
                         },
                         "11-4": {
                             label: "iOS 11.4",
-                            columnGap: "315px",
                             releases: [
                                 { name: "iOS 11.4 beta 1", date: "April 2, 2018", alignment: "left" },
                                 { name: "iOS 11.4 beta 2", date: "April 16, 2018", alignment: "right" },
@@ -1943,6 +1937,7 @@
                                 { name: "iOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "iOS 27.3 beta 2", date: "Nov 16, 2026", note: "build 2: Nov 19, 2026" },
                                 { name: "iOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
+                                { name: "iOS 27.3 RC build", date: "Dec 7, 2026", spanTwo: true },
                             ]
                         }
                     };
@@ -3550,6 +3545,7 @@
                                 { name: "iPadOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "iPadOS 27.3 beta 2", date: "Nov 16, 2026", note: "build 2: Nov 19, 2026" },
                                 { name: "iPadOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
+                                { name: "iPadOS 27.3 RC build", date: "Dec 7, 2026", spanTwo: true },
                             ]
                         }
                     };
@@ -5833,7 +5829,7 @@
                                 {
                                     pair: [
                                         { date: "macOS 15.8.3", note: "RC build 1: Nov 3, 2026\nFinal build: Nov 9, 2026" },
-                                        { date: "macOS 15.8.4", note: "RC build 1: Nov 16, 2026\nRC build 2: Nov 30, 2026" },
+                                        { date: "macOS 15.8.4", note: "RC build 1: Nov 16, 2026\nRC build 2: Nov 30, 2026\nRC build 3: Dec 7, 2026" },
                                     ],
                                     className: "release-pair-tight"
                                 }
@@ -6008,7 +6004,7 @@
                                 {
                                     pair: [
                                         { date: "macOS 26.7.3", note: "RC build 1: Nov 3, 2026\nFinal build: Nov 9, 2026" },
-                                        { date: "macOS 26.7.4", note: "RC build 1: Nov 16, 2026\nRC build 2: Nov 30, 2026" },
+                                        { date: "macOS 26.7.4", note: "RC build 1: Nov 16, 2026\nRC build 2: Nov 30, 2026\nRC build 3: Dec 7, 2026" },
                                     ],
                                     className: "release-pair-tight"
                                 }
@@ -6067,6 +6063,7 @@
                                 { name: "macOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "macOS 27.3 beta 2", date: "Nov 16, 2026" },
                                 { name: "macOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
+                                { name: "macOS 27.3 RC build", date: "Dec 7, 2026", spanTwo: true },
                             ]
                         }
                     };
@@ -6628,7 +6625,284 @@
             
                     versionSelect.addEventListener("change", renderTimeline);
                     renderTimeline();
-        },    
+        },
+        "os-x-10-8.html": () => {
+            const timelines = {
+                        "10-8": {
+                            label: "OS X 10.8",
+                            releases: [
+                                { name: "OS X 10.8 beta 1", date: "February 16, 2012", alignment: "left" },
+                                { name: "OS X 10.8 beta 2", date: "March 16, 2012", alignment: "right" },
+                                { name: "OS X 10.8 beta 3", date: "April 16, 2012", note: "update: May 1, 2012\nupdate 2: May 16, 2012", alignment: "left", },
+                                { name: "OS X 10.8 beta 4", date: "June 11, 2012", note: "update: June 19, 2012\nupdate 2: June 26, 2012", alignment: "right" },
+                                {
+                                    pair: [
+                                        { name: "OS X 10.8 GM build", date: "July 9, 2012" },
+                                        { name: "OS X 10.8 final build", date: "July 25, 2012" }
+                                    ],
+                                    className: "release-pair-builds"
+                                }
+                            ],
+                        },
+                        "10-8-1": {
+                            label: "OS X 10.8.1",
+                            releases: [
+                                { name: "OS X 10.8.1 beta 1", date: "August 10, 2012", alignment: "left" },
+                                { name: "OS X 10.8.1 beta 2", date: "August 17, 2012", alignment: "right" },
+                                { name: "OS X 10.8.1 final build", date: "August 23, 2012", spanTwo: true },
+                            ],
+                        },
+                        "10-8-2": {
+                            label: "OS X 10.8.2",
+                            releases: [
+                                { name: "OS X 10.8.2 beta 1", date: "August 23, 2012", alignment: "left" },
+                                { name: "OS X 10.8.2 beta 2", date: "September 12, 2012", alignment: "right" },
+                                { name: "OS X 10.8.2 final build", date: "September 19, 2012", spanTwo: true },
+                                { name: "OS X 10.8.2 Supplemental Update", date: "October 4, 2012", spanTwo: true },
+                            ],
+                        },
+                        "10-8-3": {
+                            label: "OS X 10.8.3",
+                            releases: [
+                                { name: "OS X 10.8.3 beta 1", date: "November 28, 2012", alignment: "left" },
+                                { name: "OS X 10.8.3 beta 2", date: "December 5, 2012", alignment: "right" },
+                                { name: "OS X 10.8.3 beta 3", date: "December 18, 2012", alignment: "left" },
+                                { name: "OS X 10.8.3 beta 4", date: "December 20, 2012", alignment: "right" },
+                                { name: "OS X 10.8.3 beta 5", date: "January 8, 2013", alignment: "left" },
+                                { name: "OS X 10.8.3 beta 6", date: "January 16, 2013", alignment: "right" },
+                                { name: "OS X 10.8.3 beta 7", date: "January 24, 2013", alignment: "left" },
+                                { name: "OS X 10.8.3 beta 8", date: "January 30, 2013", alignment: "right" },
+                                { name: "OS X 10.8.3 beta 9", date: "February 6, 2013", alignment: "left" },
+                                { name: "OS X 10.8.3 beta 10", date: "February 14, 2013", alignment: "right" },
+                                { name: "OS X 10.8.3 beta 11", date: "February 28, 2013", alignment: "left" },
+                                { name: "OS X 10.8.3 beta 12", date: "March 5, 2013", alignment: "right" },
+                                { name: "OS X 10.8.3 beta 13", date: "March 12, 2013", spanTwo: true },
+                                { name: "OS X 10.8.3 final build", date: "March 14, 2013", spanTwo: true },
+                            ],
+                        },
+                        "10-8-4": {
+                            label: "OS X 10.8.4",
+                            releases: [
+                                { name: "OS X 10.8.4 beta 1", date: "April 1, 2013", alignment: "left" },
+                                { name: "OS X 10.8.4 beta 2", date: "April 9, 2013", alignment: "right" },
+                                { name: "OS X 10.8.4 beta 3", date: "April 17, 2013", alignment: "left" },
+                                { name: "OS X 10.8.4 beta 4", date: "April 23, 2013", alignment: "right" },
+                                { name: "OS X 10.8.4 beta 5", date: "April 30, 2013", alignment: "left" },
+                                { name: "OS X 10.8.4 beta 6", date: "May 8, 2013", alignment: "right" },
+                                { name: "OS X 10.8.4 beta 7", date: "May 15, 2013", alignment: "left" },
+                                { name: "OS X 10.8.4 beta 8", date: "May 24, 2013", alignment: "right" },
+                                { name: "OS X 10.8.4 final build", date: "June 4, 2013", spanTwo: true },
+                                { name: "OS X 10.8.4 Security Update 2013-003", date: "July 2, 2013", spanTwo: true },
+                            ],
+                        },
+                        "10-8-5": {
+                            label: "OS X 10.8.5",
+                            gridMaxWidth: "1310px",
+                            sectionedLayout: true,
+                            releases: [
+                                { mainLabel: "Main Update" },
+                                { name: "OS X 10.8.5 beta 1", date: "June 19, 2013", alignment: "left" },
+                                { name: "OS X 10.8.5 beta 2", date: "June 26, 2013", alignment: "right" },
+                                { name: "OS X 10.8.5 beta 3", date: "July 3, 2013", alignment: "left" },
+                                { name: "OS X 10.8.5 beta 4", date: "July 10, 2013", alignment: "right" },
+                                { name: "OS X 10.8.5 beta 5", date: "July 17, 2013", alignment: "left" },
+                                { name: "OS X 10.8.5 beta 6", date: "July 24, 2013", alignment: "right" },
+                                { name: "OS X 10.8.5 beta 7", date: "July 31, 2013", alignment: "left" },
+                                { name: "OS X 10.8.5 beta 8", date: "August 7, 2013", alignment: "right" },
+                                { name: "OS X 10.8.5 beta 9", date: "September 4, 2013", spanTwo: true },
+                                { name: "OS X 10.8.5 final build", date: "September 12, 2013", spanTwo: true },
+                                { supplementalLabel: "Supplemental Updates" },
+                                { name: "OS X 10.8.5 Supplemental Update", date: "October 3, 2013", spanTwo: true },
+                                { name: "OS X 10.8.5 Supplemental Update (2)", date: "September 24, 2014", spanTwo: true },
+                                { name: "OS X 10.8.5 NTP Update", date: "December 22, 2014", spanTwo: true },
+                                { 
+                                    sectionLabel: "Security Updates",
+                                    sectionWidth: "wide",
+                                    sectionLayout: "security-grid",
+                                },
+                                { 
+                                    trio: [
+                                        { date: "2014-001", note: "Final build: Feb 25, 2014" },
+                                        { date: "2014-002", note: "Final build: Apr 22, 2014" },
+                                        { date: "2014-003", note: "Final build: Jun 30, 2014", },
+                                ],
+                                className: "release-trio-tight",
+                                securityRow: "2021"
+                                },
+                                {
+                                    pair: [
+                                        { date: "2014-004", note: "Final build: Sep 17, 2014" },
+                                        { date: "2014-005", note: "Final build: Oct 16, 2014" },
+                                    ],
+                                    className: "release-pair-tight",
+                                    securityRow: "2021"
+                                },
+                                {
+                                    trio: [
+                                        { date: "2015-001", note: "Final build: Jan 27, 2015" },
+                                        { date: "2015-002", note: "Final build: Mar 9, 2015" },
+                                        { date: "2016-004", note: "Final build: Apr 8, 2015", },
+                                    ],
+                                    className: "release-trio-tight",
+                                    securityRow: "2022"
+                                },
+                                {
+                                    pair: [
+                                        { date: "2015-005", note: "Final build: Jun 30, 2015" },
+                                        { date: "2015-006", note: "Final build: Aug 13, 2015" },
+                                    ],
+                                    className: "release-pair-tight",
+                                    securityRow: "2022"
+                                },
+                            ],
+                        },                        
+                    };
+            
+                    const versionSelect = document.getElementById("software-version");
+                    const releaseGrid = document.getElementById("release-grid");
+                    const timelineFootnote = document.getElementById("timeline-footnote");
+            
+                    function releaseMarkup(release) {
+                        if (release.mainLabel) {
+                            return `<p class="section-label span-two">${release.mainLabel}</p>`;
+                        }
+            
+                        if (release.supplementalLabel || release.sectionLabel) {
+                            return `<p class="section-label section-label-divider span-two">${release.supplementalLabel ?? release.sectionLabel}</p>`;
+                        }
+            
+                        if (release.trio) {
+                            const className = release.className ? ` ${release.className}` : "";
+                            return `<div class="release-trio${className}">${release.trio.map(releaseMarkup).join("")}</div>`;
+                        }
+            
+                        if (release.quad) {
+                            const className = release.className ? " " + release.className : "";
+                            return `<div class="release-quad${className}">${release.quad.map(releaseMarkup).join("")}</div>`;
+                        }
+                        if (release.pair) {
+                            const className = release.className ? ` ${release.className}` : "";
+                            return `<div class="release-pair${className}">${release.pair.map(releaseMarkup).join("")}</div>`;
+                        }
+            
+                        const spanClass = release.spanTwo ? " span-two" : "";
+                        const alignmentClass = release.alignment ? ` release-align-${release.alignment}` : "";
+                        const name = release.name ? `<p class="release-name">${release.name}</p>` : "";
+                        const note = release.note ? `<p class="release-note">${release.note}</p>` : "";
+                        return `<article class="release${spanClass}${alignmentClass}">
+                            ${name}
+                            <p class="release-date">${release.date}</p>${note}
+                        </article>`;
+                    }
+            
+                    function sectionedReleasesMarkup(releases) {
+                        const sections = [{ width: "standard", layout: "default", releases: [] }];
+            
+                        releases.forEach((release) => {
+                            if (release.sectionWidth === "wide" && sections.at(-1).releases.length) {
+                                sections.push({
+                                    width: "wide",
+                                    layout: release.sectionLayout ?? "default",
+                                    releases: []
+                                });
+                            }
+                            sections.at(-1).releases.push(release);
+                        });
+            
+                        return sections.map((section) => {
+                            const widthClass = section.width === "wide" ? " release-section-wide" : "";
+                            if (section.layout !== "security-grid") {
+                                return `<section class="release-section${widthClass}">
+                                    ${section.releases.map(releaseMarkup).join("")}
+                                </section>`;
+                            }
+            
+                            const flatten = (release) => {
+                                if (release.pair) return release.pair.flatMap(flatten);
+                                if (release.trio) return release.trio.flatMap(flatten);
+                                if (release.quad) return release.quad.flatMap(flatten);
+                                return [release];
+                            };
+                            const desktopRows = [];
+            
+                            section.releases.forEach((release) => {
+                                if (release.sectionLabel) {
+                                    desktopRows.push({ label: release });
+                                    return;
+                                }
+                                const previousRow = desktopRows.at(-1);
+                                if (release.securityRow && previousRow?.key === release.securityRow) {
+                                    previousRow.releases.push(release);
+                                    return;
+                                }
+                                desktopRows.push({ key: release.securityRow, releases: [release] });
+                            });
+            
+                            const desktopMarkup = desktopRows.map((row) => {
+                                if (row.label) return releaseMarkup(row.label);
+                                const rowReleases = row.releases.flatMap(flatten);
+                                const contentClass = row.releases.some((release) => release.securityFitContent)
+                                    ? " security-update-row--content"
+                                    : "";
+                                return `<div class="security-update-row security-update-row--${rowReleases.length}${contentClass}" style="--security-update-count: ${rowReleases.length}">
+                                    ${rowReleases.map(releaseMarkup).join("")}
+                                </div>`;
+                            }).join("");
+                            const mobileMarkup = section.releases.map((release) => {
+                                if (release.sectionLabel) return releaseMarkup(release);
+                                const releases = flatten(release);
+                                return releases.reduce((rows, release, index) => {
+                                    if (index % 3 === 0) rows.push([]);
+                                    rows.at(-1).push(release);
+                                    return rows;
+                                }, []).map((row) => `<div class="security-update-mobile-row security-update-mobile-row--${row.length}">
+                                    ${row.map(releaseMarkup).join("")}
+                                </div>`).join("");
+                            }).join("");
+            
+                            return `<section class="release-section${widthClass}">
+                                <div class="security-update-desktop span-two">${desktopMarkup}</div>
+                                <div class="security-update-mobile">${mobileMarkup}</div>
+                            </section>`;
+                        }).join("");
+                    }
+            
+                    function renderTimeline() {
+                        const timeline = timelines[versionSelect.value];
+            
+                        if (!timeline) {
+                            releaseGrid.setAttribute("aria-label", "Timeline coming soon");
+                            releaseGrid.innerHTML = '<p class="timeline-message span-two">This timeline is coming soon</p>';
+                            timelineFootnote.hidden = true;
+                            timelineFootnote.textContent = "";
+                            return;
+                        }
+            
+                        releaseGrid.setAttribute("aria-label", `${timeline.label} release dates`);
+                        timelineFootnote.textContent = timeline.footnote ?? "";
+                        timelineFootnote.hidden = !timeline.footnote;
+                        if (timeline.gridMaxWidth) {
+                            releaseGrid.style.setProperty("--timeline-grid-max-width", timeline.gridMaxWidth);
+                        } else {
+                            releaseGrid.style.removeProperty("--timeline-grid-max-width");
+                        }
+                        let markup = timeline.sectionedLayout
+                            ? sectionedReleasesMarkup(timeline.releases)
+                            : timeline.releases.map(releaseMarkup).join("");
+            
+                        if (timeline.supplemental?.length) {
+                            markup += `<section class="span-two supplemental" aria-label="Supplemental releases">
+                                <p class="section-label">supplemental releases</p>
+                                ${timeline.supplemental.map(releaseMarkup).join("")}
+                            </section>`;
+                        }
+            
+                        releaseGrid.innerHTML = markup;
+                    }
+            
+                    versionSelect.addEventListener("change", renderTimeline);
+                    renderTimeline();
+        },        
         "os-x-10-9.html": () => {
             const timelines = {
                         "10-9": {
@@ -6652,7 +6926,7 @@
                             ],
                         },
                         "10-9-1": {
-                            label: "OS X 10.10.1",
+                            label: "OS X 10.9.1",
                             releases: [
                                 { name: "OS X 10.9.1 beta 1", date: "November 15, 2013", alignment: "left" },
                                 { name: "OS X 10.9.1 beta 2", date: "November 21, 2013", alignment: "right" },
@@ -8068,6 +8342,7 @@
                                 { name: "tvOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "tvOS 27.3 beta 2", date: "Nov 16, 2026" },
                                 { name: "tvOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
+                                { name: "tvOS 27.3 RC build", date: "Dec 7, 2026", spanTwo: true },
                             ]
                         }
                     };
@@ -8520,6 +8795,7 @@
                                 { name: "visionOS 27.3 beta 1", date: "November 3, 2026", alignment: "left" },
                                 { name: "visionOS 27.3 beta 2", date: "November 16, 2026", alignment: "right" },
                                 { name: "visionOS 27.3 beta 3", date: "November 30, 2026", spanTwo: true },
+                                { name: "visionOS 27.3 RC build", date: "December 7, 2026", spanTwo: true },
                             ]
                         }
                     };
@@ -9051,6 +9327,7 @@
                                 { name: "watchOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "watchOS 27.3 beta 2", date: "Nov 16, 2026" },
                                 { name: "watchOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
+                                { name: "watchOS 27.3 RC build", date: "Dec 7, 2026", spanTwo: true }
                             ]
                         }
                     };
