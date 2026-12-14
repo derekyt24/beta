@@ -1,5 +1,5 @@
 (() => {
-    const transitionDuration = 150;
+    const transitionDuration = 175;
     const transitionStates = new WeakMap();
 
     function fadeAndRenderVersion(select, state) {
@@ -152,7 +152,7 @@
             const timelineData = {
                     ios: { label: "iOS", versions: ["6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "26", "27"] },
                     ipados: { label: "iPadOS", versions: ["13", "14", "15", "16", "17", "18", "26", "27"] },
-                    "os-x": { label: "OS X", versions: ["10.9", "10.10", "10.11"] },
+                    "os-x": { label: "OS X", versions: ["10.8", "10.9", "10.10", "10.11"] },
                     macos: { label: "macOS", versions: ["10.12", "10.13", "10.14", "10.15", "11", "12", "13", "14", "15", "26", "27"] },
                     visionos: { label: "visionOS", versions: ["1", "2", "26", "27"] },
                     watchos: { label: "watchOS", versions: ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "26", "27" ] },
@@ -1937,7 +1937,13 @@
                                 { name: "iOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "iOS 27.3 beta 2", date: "Nov 16, 2026", note: "build 2: Nov 19, 2026" },
                                 { name: "iOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
-                                { name: "iOS 27.3 RC build", date: "Dec 7, 2026", spanTwo: true },
+                                {
+                                    pair: [
+                                        { name: "iOS 27.3 RC build", date: "Dec 7, 2026", },
+                                        { name: "iOS 27.3 final build", date: "Dec 14, 2026" },
+                                    ],
+                                    className: "release-pair-builds"
+                                },
                             ]
                         }
                     };
@@ -3545,7 +3551,13 @@
                                 { name: "iPadOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "iPadOS 27.3 beta 2", date: "Nov 16, 2026", note: "build 2: Nov 19, 2026" },
                                 { name: "iPadOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
-                                { name: "iPadOS 27.3 RC build", date: "Dec 7, 2026", spanTwo: true },
+                                {
+                                    pair: [
+                                        { name: "iPadOS 27.3 RC build", date: "Dec 7, 2026", },
+                                        { name: "iPadOS 27.3 final build", date: "Dec 14, 2026" },
+                                    ],
+                                    className: "release-pair-builds"
+                                },                                
                             ]
                         }
                     };
@@ -5829,7 +5841,7 @@
                                 {
                                     pair: [
                                         { date: "macOS 15.8.3", note: "RC build 1: Nov 3, 2026\nFinal build: Nov 9, 2026" },
-                                        { date: "macOS 15.8.4", note: "RC build 1: Nov 16, 2026\nRC build 2: Nov 30, 2026\nRC build 3: Dec 7, 2026" },
+                                        { date: "macOS 15.8.4", note: "RC build 1: Nov 16, 2026\nRC build 2: Nov 30, 2026\nRC build 3: Dec 7, 2026\nFinal build: Dec 14, 2026" },
                                     ],
                                     className: "release-pair-tight"
                                 }
@@ -6004,7 +6016,7 @@
                                 {
                                     pair: [
                                         { date: "macOS 26.7.3", note: "RC build 1: Nov 3, 2026\nFinal build: Nov 9, 2026" },
-                                        { date: "macOS 26.7.4", note: "RC build 1: Nov 16, 2026\nRC build 2: Nov 30, 2026\nRC build 3: Dec 7, 2026" },
+                                        { date: "macOS 26.7.4", note: "RC build 1: Nov 16, 2026\nRC build 2: Nov 30, 2026\nRC build 3: Dec 7, 2026\nRC build 4: Dec 14, 2026" },
                                     ],
                                     className: "release-pair-tight"
                                 }
@@ -6048,7 +6060,7 @@
                                 {
                                     pair: [
                                         { name: "macOS 27.2 RC build", date: "Oct 19, 2026" },
-                                        { name: "macOS 27.2 RC build", date: "Oct 26, 2026" },
+                                        { name: "macOS 27.2 final build", date: "Oct 26, 2026" },
                                     ],
                                     className: "release-pair-builds"
                                 }
@@ -6063,7 +6075,13 @@
                                 { name: "macOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "macOS 27.3 beta 2", date: "Nov 16, 2026" },
                                 { name: "macOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
-                                { name: "macOS 27.3 RC build", date: "Dec 7, 2026", spanTwo: true },
+                                {
+                                    pair: [
+                                        { name: "macOS 27.3 RC build", date: "Dec 7, 2026", },
+                                        { name: "macOS 27.3 final build", date: "Dec 14, 2026" },
+                                    ],
+                                    className: "release-pair-builds"
+                                },                                
                             ]
                         }
                     };
@@ -8342,7 +8360,13 @@
                                 { name: "tvOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "tvOS 27.3 beta 2", date: "Nov 16, 2026" },
                                 { name: "tvOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
-                                { name: "tvOS 27.3 RC build", date: "Dec 7, 2026", spanTwo: true },
+                                {
+                                    pair: [
+                                        { name: "tvOS 27.3 RC build", date: "Dec 7, 2026", },
+                                        { name: "tvOS 27.3 final build", date: "Dec 14, 2026" },
+                                    ],
+                                    className: "release-pair-builds"
+                                },                                
                             ]
                         }
                     };
@@ -8795,7 +8819,13 @@
                                 { name: "visionOS 27.3 beta 1", date: "November 3, 2026", alignment: "left" },
                                 { name: "visionOS 27.3 beta 2", date: "November 16, 2026", alignment: "right" },
                                 { name: "visionOS 27.3 beta 3", date: "November 30, 2026", spanTwo: true },
-                                { name: "visionOS 27.3 RC build", date: "December 7, 2026", spanTwo: true },
+                                {
+                                    pair: [
+                                        { name: "visionOS 27.3 RC build", date: "December 7, 2026", },
+                                        { name: "visionOS 27.3 final build", date: "December 14, 2026" },
+                                    ],
+                                    className: "release-pair-builds"
+                                },                                
                             ]
                         }
                     };
@@ -9327,7 +9357,13 @@
                                 { name: "watchOS 27.3 beta 1", date: "Nov 3, 2026" },
                                 { name: "watchOS 27.3 beta 2", date: "Nov 16, 2026" },
                                 { name: "watchOS 27.3 beta 3", date: "Nov 30, 2026", spanTwo: true },
-                                { name: "watchOS 27.3 RC build", date: "Dec 7, 2026", spanTwo: true }
+                                {
+                                    pair: [
+                                        { name: "watchOS 27.3 RC build", date: "Dec 7, 2026", },
+                                        { name: "watchOS 27.3 final build", date: "Dec 14, 2026" },
+                                    ],
+                                    className: "release-pair-builds"
+                                },                                
                             ]
                         }
                     };

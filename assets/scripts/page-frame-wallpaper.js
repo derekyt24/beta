@@ -7,7 +7,6 @@
     const originalBodyBackgroundImage = body.style.getPropertyValue('background-image');
     const originalBodyBackgroundPriority = body.style.getPropertyPriority('background-image');
     let bodyBackgroundIsAdjusted = false;
-    let frameBackgroundIsAdjusted = false;
 
     function restoreAdjustedBackgrounds() {
         if (bodyBackgroundIsAdjusted) {
@@ -19,10 +18,6 @@
             bodyBackgroundIsAdjusted = false;
         }
 
-        if (frameBackgroundIsAdjusted) {
-            frame.style.removeProperty('background-image');
-            frameBackgroundIsAdjusted = false;
-        }
     }
 
     function syncWallpaperFrame() {
@@ -35,18 +30,14 @@
         const bodyWallpaper = bodyStyle.backgroundImage !== 'none'
             ? bodyStyle.backgroundImage
             : beforeStyle.backgroundImage;
-        const frameWallpaper = frameStyle.backgroundImage !== 'none'
-            ? frameStyle.backgroundImage
-            : 'none';
+        const frameWallpaper = frameStyle.getPropertyValue('--page-frame-source-image').trim();
         const configuredWallpaper = bodyStyle.getPropertyValue(
             isMobile ? '--page-frame-background-mobile' : '--page-frame-background'
-        ).trim();
+        ).trim() || bodyStyle.getPropertyValue('--page-frame-background-image').trim();
         const wallpaper = isMobile
-            ? (frameWallpaper !== 'none' ? frameWallpaper : bodyWallpaper !== 'none' ? bodyWallpaper : configuredWallpaper || 'none')
-            : (bodyWallpaper !== 'none' ? bodyWallpaper : frameWallpaper);
-        const wallpaperStyle = isMobile && frameWallpaper !== 'none'
-            ? frameStyle
-            : bodyStyle.backgroundImage !== 'none'
+            ? (frameWallpaper && frameWallpaper !== 'none' ? frameWallpaper : bodyWallpaper !== 'none' ? bodyWallpaper : configuredWallpaper || 'none')
+            : (bodyWallpaper !== 'none' ? bodyWallpaper : configuredWallpaper || 'none');
+        const wallpaperStyle = bodyStyle.backgroundImage !== 'none'
                 ? bodyStyle
                 : beforeStyle.backgroundImage !== 'none'
                     ? beforeStyle
@@ -59,12 +50,7 @@
 
         if (!isMobile) return;
 
-        if (wallpaper !== 'none') {
-            frame.style.setProperty('background-image', wallpaper, 'important');
-            frameBackgroundIsAdjusted = true;
-        }
-
-        body.style.setProperty('background-image', 'none', 'important');
+        body.style.setProperty('background-image', 'none');
         bodyBackgroundIsAdjusted = true;
     }
 

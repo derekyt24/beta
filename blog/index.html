@@ -1,0 +1,244 @@
+---
+---
+<head>
+    <title>Projects &#8211; DerekYT (beta)</title>
+    <link rel="icon" type="image/png" href="/assets/favicon-beta.png">
+    <!-- Font information (start) -->
+    <link rel="preconnect" href="https://rsms.me/">
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <!-- Font information (end) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        button, input, select, textarea {
+            font-family: inherit;
+        }
+
+        body {
+            background-color: #000000;
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;
+            background-attachment:fixed;
+            font-family: "Inter", sans-serif;
+            font-weight:400;
+            color:#ffffff;
+            text-align:left;
+            max-width:750px;
+            margin:0 auto;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            padding: 25px 20px 25px 20px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                background-image: url('https://beta.derekyt.dev/assets/bg-images/blog-mobile.png');
+            }
+        }
+
+        @media (min-width: 601px) {
+            body {
+                background-image: url('https://beta.derekyt.dev/assets/bg-images/blog-desktop.png');
+            }
+        }
+
+        a:link {
+            color: rgb(255,255,255,0.83);
+        }
+
+        a:hover {
+            color: rgb(255,255,255,0.67);
+        }
+
+        a:visited {
+            color: rgb(255,255,255,0.5);
+        }
+
+        .beta-label-style {
+            background-color: rgba(247, 220, 46, 0.5);
+            margin-top: 12.5px;
+            /*margin-bottom: 20px;*/
+            padding:14px;
+            font-size:15px;
+            line-height:1.4;
+            border-radius: 7px;
+        }
+
+        .in-progress-note-style {
+            background-color: rgba(0, 170, 255, 0.33);
+            margin-top: 12.5px;
+            padding: 14px;
+            border-radius: 7px;
+        }
+
+        .note-main-text {
+            color: rgb(255,255,255);
+            line-height: 1.4;
+            margin: 0;
+            font-size: 15px;
+
+        }
+
+        .note-metadata {
+            color: rgba(255,255,255,0.5);
+            font-size: 11px;
+            margin: 6px 0 0;
+            letter-spacing: 0.02em;
+        }
+        
+        .welcome-font {
+            margin-top:20px;
+            margin-bottom:15px;
+            font-size:36px;
+            font-weight:500;
+            letter-spacing:-0.01em;
+        }
+
+        .subhead {
+            line-height: 23px;
+            margin: 10px 0 10px;
+        }
+        
+        .post-frame {
+            background-color: rgba(0,0,0,0.5);
+            margin: 15px 0 15px;
+            padding: 13px;
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+        }
+
+        .post-details {
+            display: flex;
+            max-height: 200px;
+            max-width: 100%;
+            gap: 15px;
+            align-items: flex-start;
+        }
+
+        .post-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin: 0;
+            letter-spacing: -0.01em;
+            font-size: 24px;
+            font-weight: 500;
+        }
+
+        .post-metadata {
+            color: rgba(255,255,255,0.5);
+            font-size: 14px;
+            margin: 10px 0 0px;
+        }
+
+        div img {
+            width: 100px;
+            height: 100px;
+            border-radius: 7px;
+            background-size: cover;
+        }
+
+        @media (max-width: 600px) {
+            .subhead {
+                line-height: 21px;
+                font-size: 14px;
+            }
+            
+            .post-details {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .post-title {
+                font-size: 21px;
+            }
+
+            .post-metadata {
+                font-size: 12px;
+            }
+
+            div img {
+                width: 75px;
+                height: 75px;
+                border-radius: 7px;
+                background-size: cover;
+            }
+        }        
+
+        footer {
+            font-size:10px;
+            letter-spacing:0.25px;
+            opacity:0.5;
+            margin-top: auto;
+        }
+
+        footer a,
+        footer a:link,
+        footer a:visited {
+            color:inherit;
+        }
+    </style>
+</head>
+<body class="page-framed page-framed-wallpaper">
+    <div id="page-scroll">
+    <header>
+    {% include site-header.html %}
+    <div class="in-progress-note-style">
+        <p class="note-main-text">This page is in development, and will change over time. The two articles with images are only examples; I have not written them.</p>
+        <p class="note-metadata" data-utc="2026-11-28T00:29Z">November 28, 2026 • 00:29 UTC</p>
+    </div>
+    <h1 class="welcome-font">Blog</h1>
+    <p class="subhead">Occasionally, I'll write a post about something. I'm not expected to set any standards with them; the main goal is for me to express my thoughts and feelings.</p>
+    <div class="post-frame" hidden>
+        <div class="post-details">
+            <img src="https://beta.derekyt.dev/assets/bg-images/releases-derekyt-dev-background.png">
+            <div>
+                <p class="post-title"><a style="text-decoration: none;" href="https://beta.derekyt.dev/blog/02">Updates to my site are changing (link doesn't work) &#8250;</a></p>
+                <p class="post-metadata" data-utc="2026-11-30T20:00Z">December 4, 2026 • 20:00 UTC</p>
+            </div>
+        </div>
+    </div>    
+    
+    <div class="post-frame">
+        <div class="post-details">
+            <img src="https://beta.derekyt.dev/assets/blog/01-preview.png">
+            <div>
+                <p class="post-title"><a style="text-decoration: none;" href="https://beta.derekyt.dev/blog/01">Introducing the DerekYT blog (link doesn't work) &#8250;</a></p>
+                <p class="post-metadata" data-utc="2026-12-02T03:55Z">Dec 2, 2026 • 03:55 UTC</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="post-frame">
+        <div class="post-details">
+           <div>
+                <p class="post-title"><a style="text-decoration: none;" href="https://derekyt.dev/entries/august-2026/1">Introducing derekyt.dev version 1.1 &#8250;</a></p>
+                <p class="post-metadata" data-utc="2026-08-14T09:12Z">August 14, 2026 at 09:14 UTC</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="post-frame">
+        <div class="post-details">
+           <div>
+                <p class="post-title"><a style="text-decoration: none;" href="https://derekyt.dev/on-ai-and-vibe-coding">On AI and vibe coding &#8250;</a></p>
+                <p class="post-metadata" data-utc="2026-06-30T08:30Z">June 30, 2026 at 08:30 UTC</p>
+            </div>
+        </div>
+    </div>    
+    </header>
+<footer>AI models from Anthropic and OpenAI assisted in developing features on this site.</footer>
+<script>
+    document.querySelectorAll('[data-utc]').forEach(el => {
+    const date = new Date(el.dataset.utc);
+    el.textContent = "" + date.toLocaleString(undefined, {
+        year: 'numeric', month: 'short', day: 'numeric',
+        hour: 'numeric', minute: '2-digit',
+        timeZoneName: 'short'
+    });
+});
+</script>
+    </div>
+</body>

@@ -6,7 +6,16 @@
 
     body.page-framed-wallpaper #page-scroll {
         background-color: var(--page-frame-background-color, transparent);
-        background-attachment: fixed;
+        background-image: linear-gradient(var(--page-frame-tint, rgba(0, 0, 0, 0.2)), var(--page-frame-tint, rgba(0, 0, 0, 0.2))), var(--page-frame-background-image, none);
+        background-attachment: scroll, fixed;
+        background-position: center, var(--page-frame-background-position, center);
+        background-size: cover, var(--page-frame-background-size, cover);
         background-repeat: no-repeat;
+    }
+}
+
+@media (prefers-color-scheme: dark) and (max-width: 600px) {
+    body.page-framed-wallpaper #page-scroll {
+        --page-frame-tint: rgba(0, 0, 0, 0.5);
     }
 }
